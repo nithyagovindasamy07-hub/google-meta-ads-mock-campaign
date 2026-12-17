@@ -103,4 +103,3 @@ The campaign includes multiple advertising headlines, descriptions, call-to-acti
 
 This project demonstrates the planning of a paid advertising campaign using Google Ads and Meta Ads. It covers audience identification, advertising copywriting, budget allocation, performance measurement, and optimisation strategies.
 
-*Note: This is a simulated campaign plan created for learning and internship purposes. No live advertising results are claimed.*
